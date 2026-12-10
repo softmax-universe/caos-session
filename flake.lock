@@ -10,11 +10,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796881727,
-        "narHash": "sha256-pKC15agjKURwO/brcsdaX+xH/WRzKr7R1nugzqU58nk=",
+        "lastModified": 1796939891,
+        "narHash": "sha256-RLJ0B++kM91oDKAxxeqoWTfH+L75b2Ploj94zztl5Kc=",
         "owner": "softmax-universe",
         "repo": "caos",
-        "rev": "a393b7fac7cc35143d314d57328d8ac93fc20270",
+        "rev": "23fc38bebee083dae9dcc22c327a8f9bb692072a",
         "type": "github"
       },
       "original": {
