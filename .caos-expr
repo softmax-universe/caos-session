@@ -19,4 +19,4 @@
 #
 # Both revs must equal what flake.lock locks for `--input=caos`. The loader
 # checks exactly that and refuses the evaluation if they differ.
-run --base:@@=github:softmax-universe/caos?rev=285d468411dfcc811f0f1793e94be7141b927003&dir=std/flake-input-loader --in:@=. --expr=$CAOS_EXPR --input=caos --input-tree:@@=github:softmax-universe/caos?rev=285d468411dfcc811f0f1793e94be7141b927003&dir=std --output-path=caos-std
+run --base:@@=github:softmax-universe/caos?rev=a393b7fac7cc35143d314d57328d8ac93fc20270&dir=std/flake-input-loader --in:@=. --expr=$CAOS_EXPR --input=caos --input-tree:@@=github:softmax-universe/caos?rev=a393b7fac7cc35143d314d57328d8ac93fc20270&dir=std --output-path=caos-std
